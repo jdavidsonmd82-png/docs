@@ -1,0 +1,81 @@
+{
+  "projectType": "saas",
+  "projectName": "HealthSolution Grocery List",
+  "projectDescription": "A grocery shopping list app that lets you create, organize, and track items for every shopping trip.",
+  "theme": "almond",
+  "primaryColor": "#ef7025",
+  "lightColor": "#eec9bc",
+  "darkColor": "#4fa1ab",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guide",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "account-setup"
+            ]
+          },
+          {
+            "group": "Shopping Lists",
+            "pages": [
+              "lists/create-list",
+              "lists/add-items",
+              "lists/organize-items",
+              "lists/share-list"
+            ]
+          },
+          {
+            "group": "Managing Items",
+            "pages": [
+              "items/categories",
+              "items/quantities-units",
+              "items/check-off-items",
+              "items/recurring-items"
+            ]
+          },
+          {
+            "group": "Account & Settings",
+            "pages": [
+              "settings/profile",
+              "settings/notifications",
+              "settings/stores"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "faq",
+              "troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Create and manage multiple grocery shopping lists",
+    "Add items with quantities, units, and categories",
+    "Check off items as you shop in real time",
+    "Organize items by store section or aisle",
+    "Share lists with family or household members",
+    "Set recurring items for regular shopping trips",
+    "Receive notifications and reminders",
+    "Store preferences and favorite stores"
+  ],
+  "publicApiSurface": [
+    "Create list",
+    "Add item to list",
+    "Update item (quantity, unit, category)",
+    "Check off / uncheck item",
+    "Delete item",
+    "Delete list",
+    "Share list with another user",
+    "Set recurring items",
+    "Browse item categories",
+    "Manage store preferences"
+  ]
+}
